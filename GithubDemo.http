@@ -1,0 +1,6 @@
+@GithubDemo_HostAddress = http://localhost:5292
+
+GET {{GithubDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
